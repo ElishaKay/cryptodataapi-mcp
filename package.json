@@ -1,0 +1,43 @@
+{
+  "name": "cryptodataapi-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for CryptoDataAPI — gives AI agents real-time crypto market data",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cryptodataapi-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "crypto",
+    "bitcoin",
+    "market-data",
+    "ai-agents",
+    "claude",
+    "model-context-protocol"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VENTURE-AI-LABS/cryptodataapi-mcp"
+  }
+}
