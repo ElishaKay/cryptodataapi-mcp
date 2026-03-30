@@ -84,6 +84,10 @@ Add to `.cursor/mcp.json` in your project:
 }
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/venture-ai-labs-cryptodataapi-mcp).
+
 ## Example Usage
 
 Once configured, you can ask your AI:
